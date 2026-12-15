@@ -59,49 +59,49 @@ flutter run
 
 **Security note:** Khata AI and Voice Tasks currently use API keys inside the application for demonstration purposes. For production, all AI requests should be routed through a secure backend.
 
-### Application Screenshots
+###1. Splash Screen
 
-#### 1. Splash Screen
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/a31f6222-021b-41fb-8fd2-881c6fc6fac8" width="280" alt="Khata AI Splash Screen">
+</p>
 
-\<p align="center">   \<img src="[https://github.com/user-attachments/assets/a31f6222-021b-41fb-8fd2-881c6fc6fac8](https://github.com/user-attachments/assets/a31f6222-021b-41fb-8fd2-881c6fc6fac8)" width="280" alt="Khata AI Splash Screen"/> \</p>
+2. Home Screen
 
-#### 2. Home Screen
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/61c64111-1027-4aba-8ca9-877572563764" width="280" alt="Khata AI Home Screen">
+  <img src="https://github.com/user-attachments/assets/6791c298-c5dd-41bd-abe9-7480b05a8506" width="280" alt="Khata AI Empty State">
+</p>
 
-\<p align="center">
-&#x20; \<img src="[https://github.com/user-attachments/assets/61c64111-1027-4aba-8ca9-877572563764](https://github.com/user-attachments/assets/61c64111-1027-4aba-8ca9-877572563764)" width="280" alt="Khata AI Home Screen"/>
-&#x20; \&nbsp;\&nbsp;\&nbsp;
-&#x20; \<img src="[https://github.com/user-attachments/assets/6791c298-c5dd-41bd-abe9-7480b05a8506](https://github.com/user-attachments/assets/6791c298-c5dd-41bd-abe9-7480b05a8506)" width="280" alt="Khata AI Empty State"/>
-\</p>
+3. Khata Voice Entry & PIN Lock
 
-#### 3. Khata Voice Entry
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/dff8a3b2-125f-448e-8d65-3fbd099ae150" width="280" alt="Khata Voice Entry">
+  <img src="https://github.com/user-attachments/assets/f4d0e503-e970-4a97-b6db-108262e439ea" width="280" alt="Khata PIN Lock">
+</p>
 
-\<p align="center">
-&#x20; \<img src="[https://github.com/user-attachments/assets/dff8a3b2-125f-448e-8d65-3fbd099ae150](https://github.com/user-attachments/assets/dff8a3b2-125f-448e-8d65-3fbd099ae150)" width="280" alt="Khata Voice Entry"/>
-&#x20; \&nbsp;\&nbsp;\&nbsp;
-&#x20; \<img src="[https://github.com/user-attachments/assets/f4d0e503-e970-4a97-b6db-108262e439ea](https://github.com/user-attachments/assets/f4d0e503-e970-4a97-b6db-108262e439ea)" width="280" alt="Khata PIN Lock"/>
-\</p>
+4. Khata Ledger & AI Reminder
 
-#### 4. Khata Ledger & AI Reminder
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/3b659471-4da9-4d2c-ab28-534589cf5cae" width="280" alt="Khata Ledger and AI Reminder">
+</p>
 
-\<p align="center">   \<img src="[https://github.com/user-attachments/assets/3b659471-4da9-4d2c-ab28-534589cf5cae](https://github.com/user-attachments/assets/3b659471-4da9-4d2c-ab28-534589cf5cae)" width="280" alt="Khata Ledger and AI Reminder"/> \</p>
+5. Khata Reports
 
-#### 5. Khata Reports
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/070a977c-4f08-4356-a214-757a0065f5a8" width="280" alt="Khata Reports">
+</p>
 
-\<p align="center">
-&#x20; \<img src="[https://github.com/user-attachments/assets/070a977c-4f08-4356-a214-757a0065f5a8](https://github.com/user-attachments/assets/070a977c-4f08-4356-a214-757a0065f5a8)" width="280" alt="Khata Reports"/>
-\</p>
+6. Munshi AI
 
-#### 6. Munshi AI
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/af5805d8-baa6-4310-9c98-dbadebaaa38e" width="280" alt="Munshi AI">
+</p>
 
-\<p align="center">
-&#x20; \<img src="[https://github.com/user-attachments/assets/af5805d8-baa6-4310-9c98-dbadebaaa38e](https://github.com/user-attachments/assets/af5805d8-baa6-4310-9c98-dbadebaaa38e)" width="280" alt="Munshi AI"/>
-\</p>
+7. Khata AI Risk Assessment
 
-#### 7. Khata AI Risk Assessment
-
-\<p align="center">
-&#x20; \<img src="[https://github.com/user-attachments/assets/2c77f7b3-f0b9-43df-a28f-843aefeb2b83](https://github.com/user-attachments/assets/2c77f7b3-f0b9-43df-a28f-843aefeb2b83)" width="280" alt="Khata AI Risk Assessment"/>
-\</p>
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/2c77f7b3-f0b9-43df-a28f-843aefeb2b83" width="280" alt="Khata AI Risk Assessment">
+</p>
 
 ### Application Features
 
