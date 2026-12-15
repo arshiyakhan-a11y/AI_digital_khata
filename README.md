@@ -1,90 +1,8 @@
-# AI Apps
+# Khata AI
 
-Three voice- and AI-powered mobile apps that share one architecture (MVVM + Provider). Each app keeps its data on the device or in its own backend and uses AI to turn plain speech and text into structured, useful output.
+A digital khata (credit ledger) you can talk to. Add entries by voice, send a polite repayment reminder in one tap, and check whether a customer is safe to lend to. Your data stays on your device.
 
-| App | What it does | Storage |
-|---|---|---|
-| [**Khata AI**](#khata-ai) | Voice-first digital ledger for shopkeepers, with reminders, reports and a risk check | SQLite |
-| [**Sada**](voice_tasks/README.md) (`voice_tasks`) | Speak once, get tasks, a day plan and follow-ups | SQLite |
-| **AI Store** (`ai_store`) | Shop with AI help, orders and an admin panel | Node.js backend |
-
----
-
-## Architecture
-
-All apps follow the same layered structure:
-
-```text
-lib/
-├── core/         theme, AI service, shared widgets
-├── models/       data classes
-├── data/         database access
-├── viewmodels/   state and AI calls (Provider)
-└── views/        screens
-```
-
-## Getting started
-
-### 1. Initialize each app
-
-```bash
-flutter create .
-flutter pub get
-```
-
-### 2. Platform permissions
-
-| Platform | Required |
-|---|---|
-| Android | `RECORD_AUDIO` and `INTERNET` in `AndroidManifest.xml` |
-| iOS | Microphone and speech-recognition usage descriptions in `Info.plist` |
-
-### 3. Configuration
-
-| App | Database | Configuration |
-|---|---|---|
-| `khata_ai` | SQLite | Anthropic API key |
-| `voice_tasks` | SQLite | Anthropic API key |
-| `ai_store` | Backend | Node.js + Anthropic API |
-
-**Khata AI and Sada**
-
-```bash
-flutter run --dart-define=ANTHROPIC_KEY=sk-...
-```
-
-**AI Store**
-
-Start the backend first:
-
-```bash
-cd backend
-npm install
-ANTHROPIC_KEY=sk-... npm start
-```
-
-Then run the app:
-
-```bash
-flutter run
-```
-
-| Target | Backend address |
-|---|---|
-| Android emulator | `10.0.2.2:3000` |
-| Physical device | `--dart-define=API=http://<pc-ip>:3000` |
-
-The first registered user automatically becomes the admin.
-
-> **Security note:** Khata AI and Sada keep the API key inside the app, which is acceptable for a demo only. For production, route every AI request through a secure backend.
-
----
-
-## Khata AI
-
-A digital khata (credit ledger) you can talk to. Add entries by voice, send a polite repayment reminder in one tap, and check whether a customer is safe to lend to.
-
-### Screens
+## Screens
 
 | Splash | Home | Empty state |
 |:--:|:--:|:--:|
@@ -94,7 +12,7 @@ A digital khata (credit ledger) you can talk to. Add entries by voice, send a po
 | **Reports** | **Munshi AI** | **Risk assessment** |
 | <img src="https://github.com/user-attachments/assets/070a977c-4f08-4356-a214-757a0065f5a8" width="240" alt="Reports"> | <img src="https://github.com/user-attachments/assets/af5805d8-baa6-4310-9c98-dbadebaaa38e" width="240" alt="Munshi AI"> | <img src="https://github.com/user-attachments/assets/2c77f7b3-f0b9-43df-a28f-843aefeb2b83" width="240" alt="AI risk assessment"> |
 
-### Features
+## Features
 
 | Area | What you get |
 |---|---|
@@ -108,18 +26,45 @@ A digital khata (credit ledger) you can talk to. Add entries by voice, send a po
 | **First run** | A helpful empty-khata state for new accounts |
 | **Storage** | Local SQLite, and old databases upgrade automatically |
 
-### Native splash screen
+## Architecture
 
-Run this once to generate the teal native splash:
+MVVM with Provider.
+
+```text
+lib/
+├── core/         theme, AI service, shared widgets
+├── models/       data classes
+├── data/         SQLite access
+├── viewmodels/   state and AI calls
+└── views/        screens
+```
+
+## Getting started
+
+**1. Initialize the project**
+
+```bash
+flutter create .
+flutter pub get
+```
+
+**2. Add platform permissions**
+
+| Platform | Required |
+|---|---|
+| Android | `RECORD_AUDIO` and `INTERNET` in `AndroidManifest.xml` |
+| iOS | Microphone and speech-recognition usage descriptions in `Info.plist` |
+
+**3. Generate the native splash screen (once)**
 
 ```bash
 dart run flutter_native_splash:create
 ```
 
----
+**4. Run**
 
-## Sada
+```bash
+flutter run --dart-define=ANTHROPIC_KEY=sk-...
+```
 
-Voice notes become tasks, a plan for the day and follow-up messages. See the [Sada README](voice_tasks/README.md) for screenshots, the design system and setup.
-
-<p align="center"><img src="voice_tasks/docs/screenshots/00_banner.png" alt="Sada" width="100%"></p>
+> **Security note:** the API key is kept inside the app, which is acceptable for a demo only. For production, route all AI requests through a secure backend.
